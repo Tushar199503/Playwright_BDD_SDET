@@ -7,5 +7,11 @@ export default defineConfig({
     headless: false,
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
-  }
+  },
+
+  reporter: [
+    ['list'],
+    ['html', { outputFolder: 'reports/html-report', open: 'never' }],
+    ['json', { outputFile: 'reports/json-report/report.json' }],
+  ],
 });

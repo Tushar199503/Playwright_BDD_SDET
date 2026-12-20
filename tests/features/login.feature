@@ -10,3 +10,6 @@ Scenario Outline: Login test with multiple users
         | admin    | admin123 | success         |
         | wrong   | wrong   | error    |
   
+  Scenario: Login test with DataDriven Outside
+  Given user is on the login page
+  When user logs in with test data
